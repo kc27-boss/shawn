@@ -1,0 +1,10 @@
+<i class="bi bi-truck"></i> is an HTML tag that displays a delivery truck icon from the Bootstrap Icons library.
+• <i>: The HTML element used in Bootstrap to hold an icon.
+• class="bi bi-truck": Tells Bootstrap Icons to render the bi (Bootstrap Icon) set and pick the truck graphic—commonly used for 
+
+, shipping, or dispatch options on websites and buttons.
+class="col-md-3 col-6" is a Bootstrap CSS grid attribute (note the missing c in your snippet) that controls how wide a section is on different screen sizes.
+Bootstrap divides every row into 12 columns, so these two classes create a responsive layout:
+• col-6 (Mobile / Small Screens): Takes up 6 out of 12 columns (50% width), placing 2 items side-by-side per row on phones.
+• col-md-3 (Medium Screens & Larger): Takes up 3 out of 12 columns (25% width) on tablets and desktops, placing 4 items side-by-side per row.
+If you're building a web

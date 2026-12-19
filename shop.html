@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | Lisa Pharmaceuticals</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./stlye.css">
+</head>
+<body>
+    <nav class="site-nav" aria-label="Main navigation">
+        <div class="container">
+            <a class="brand" href="./index.html"><span class="brand-mark"><img src="./lisa-logo.png" alt="Lisa Pharmaceuticals logo"></span><span>LISA <b>PHARMACEUTICALS</b></span></a>
+            <div class="nav-links"><a href="./index.html">Home</a><a class="active" href="./shop.html" aria-current="page">Shop</a><a href="./about.html">About</a><a href="./services.html">Services</a><a href="./prescription.html">Prescriptions</a><a href="./contact.html">Contact</a><a class="cart-link" href="./checkout.html"><i class="bi bi-bag"></i> Cart <span id="cartCount">0</span></a></div>
+        </div>
+    </nav>
+    <header class="page-header text-center"><div class="container"><h1 class="fw-bold">Pharmacy Shop</h1><p class="mb-0">Quality health and wellness essentials</p></div></header>
+    <main class="py-5">
+        <div class="container">
+            <div class="row g-4">
+                <aside class="col-lg-3"><div class="shop-filter"><h5 class="fw-bold mb-3">Categories</h5><a href="#pain-relief">Pain Relief</a><a href="#cold-flu">Cold &amp; Flu</a><a href="#vitamins">Vitamins &amp; Supplements</a><a href="#first-aid">First Aid</a><a href="#personal-care">Personal Care</a></div></aside>
+                <div class="col-lg-9">
+                    <div class="mb-4">
+                        <label class="form-label fw-bold" for="shopSearch">Search products</label>
+                        <div class="input-group">
+                            <span class="input-group-text bg-white"><i class="bi bi-search"></i></span>
+                            <input id="shopSearch" class="form-control" type="search" placeholder="Try pain relief, vitamin or thermometer" autocomplete="off">
+                        </div>
+                        <small id="shopSearchStatus" class="text-muted d-block mt-2" role="status" aria-live="polite"></small>
+                    </div>
+                    <h3 id="pain-relief" class="fw-bold mb-3">Pain Relief &amp; Fever</h3>
+                    <div class="row g-4 mb-5">
+                        <div class="col-md-6 col-xl-4"><article class="product-card"><div class="product-icon"><img src="./IMGAES/images (5).jpg" alt="Medicine tablets"></div><div class="product-info"><small>PAIN RELIEF</small><h5>Paracetamol 500mg</h5><p>24 tablets</p><h4>UGX 8,500</h4><button class="btn btn-primary w-100 add-cart" data-name="Paracetamol 500mg" data-price="8500"><i class="bi bi-bag-plus"></i> Add to Cart</button></div></article></div>
+                        <div class="col-md-6 col-xl-4"><article class="product-card"><div class="product-icon"><img src="./IMGAES/images (6).jpg" alt="Pharmaceutical capsules"></div><div class="product-info"><small>PAIN RELIEF</small><h5>Ibuprofen 400mg</h5><p>20 tablets</p><h4>UGX 14,500</h4><button class="btn btn-primary w-100 add-cart" data-name="Ibuprofen 400mg" data-price="14500"><i class="bi bi-bag-plus"></i> Add to Cart</button></div></article></div>
+                        <div class="col-md-6 col-xl-4"><article class="product-card"><div class="product-icon"><img src="./IMGAES/download (3).jpg" alt="Capsules and medicine"></div><div class="product-info"><small>TOPICAL CARE</small><h5>Topical Pain Gel</h5><p>30g tube</p><h4>UGX 18,000</h4><button class="btn btn-primary w-100 add-cart" data-name="Topical Pain Gel" data-price="18000"><i class="bi bi-bag-plus"></i> Add to Cart</button></div></article></div>
+                    </div>
+                    <h3 id="cold-flu" class="fw-bold mb-3">Cold &amp; Flu</h3>
+                    <div class="row g-4 mb-5">
+                        <div class="col-md-6 col-xl-4"><article class="product-card"><div class="product-icon"><img src="./IMGAES/download (3).jpg" alt="Cold and flu medicine"></div><div class="product-info"><small>COLD &amp; FLU</small><h5>Cold &amp; Flu Syrup</h5><p>100ml bottle</p><h4>UGX 22,000</h4><button class="btn btn-primary w-100 add-cart" data-name="Cold and Flu Syrup" data-price="22000"><i class="bi bi-bag-plus"></i> Add to Cart</button></div></article></div>
+                        <div class="col-md-6 col-xl-4"><article class="product-card"><div class="product-icon"><img src="./IMGAES/images (7).jpg" alt="Medicine capsules"></div><div class="product-info"><small>COLD &amp; FLU</small><h5>Antihistamine Tablets</h5><p>10 tablets</p><h4>UGX 15,000</h4><button class="btn btn-primary w-100 add-cart" data-name="Antihistamine Tablets" data-price="15000"><i class="bi bi-bag-plus"></i> Add to Cart</button></div></article></div>
+                        <div class="col-md-6 col-xl-4"><article class="product-card"><div class="product-icon"><img src="./IMGAES/images.jpg" alt="Pharmacist dispensing medicine"></div><div class="product-info"><small>HEALTH DEVICE</small><h5>Digital Thermometer</h5><p>Fast, accurate reading</p><h4>UGX 28,000</h4><button class="btn btn-primary w-100 add-cart" data-name="Digital Thermometer" data-price="28000"><i class="bi bi-bag-plus"></i> Add to Cart</button></div></article></div>
+                    </div>
+                    <h3 id="vitamins" class="fw-bold mb-3">Vitamins &amp; Supplements</h3>
+                    <div class="row g-4 mb-5">
+                        <div class="col-md-6 col-xl-4"><article class="product-card"><div class="product-icon"><img src="./IMGAES/download (2).jpg" alt="Vitamin capsules"></div><div class="product-info"><small>VITAMINS</small><h5>Vitamin C 1000mg</h5><p>20 effervescent tablets</p><h4>UGX 32,000</h4><button class="btn btn-primary w-100 add-cart" data-name="Vitamin C 1000mg" data-price="32000"><i class="bi bi-bag-plus"></i> Add to Cart</button></div></article></div>
+                        <div class="col-md-6 col-xl-4"><article class="product-card"><div class="product-icon"><img src="./IMGAES/images (6).jpg" alt="Vitamin and supplement capsules"></div><div class="product-info"><small>VITAMINS</small><h5>Vitamin D3</h5><p>60 softgels</p><h4>UGX 38,000</h4><button class="btn btn-primary w-100 add-cart" data-name="Vitamin D3" data-price="38000"><i class="bi bi-bag-plus"></i> Add to Cart</button></div></article></div>
+                        <div class="col-md-6 col-xl-4"><article class="product-card"><div class="product-icon"><img src="./IMGAES/images (5).jpg" alt="Daily multivitamin tablets"></div><div class="product-info"><small>SUPPLEMENTS</small><h5>Daily Multivitamin</h5><p>30 tablets</p><h4>UGX 35,000</h4><button class="btn btn-primary w-100 add-cart" data-name="Daily Multivitamin" data-price="35000"><i class="bi bi-bag-plus"></i> Add to Cart</button></div></article></div>
+                    </div>
+                    <h3 id="first-aid" class="fw-bold mb-3">First Aid</h3>
+                    <div class="row g-4 mb-5">
+                        <div class="col-md-6 col-xl-4"><article class="product-card"><div class="product-icon"><img src="./IMGAES/images (4).jpg" alt="Pharmacy tablets and medicine"></div><div class="product-info"><small>FIRST AID</small><h5>Home First Aid Kit</h5><p>Complete emergency pack</p><h4>UGX 45,000</h4><button class="btn btn-primary w-100 add-cart" data-name="Home First Aid Kit" data-price="45000"><i class="bi bi-bag-plus"></i> Add to Cart</button></div></article></div>
+                        <div class="col-md-6 col-xl-4"><article class="product-card"><div class="product-icon"><img src="./IMGAES/images (3).jpg" alt="Medical preparation and wound care"></div><div class="product-info"><small>WOUND CARE</small><h5>Medical Bandages</h5><p>Pack of 10</p><h4>UGX 12,000</h4><button class="btn btn-primary w-100 add-cart" data-name="Medical Bandages" data-price="12000"><i class="bi bi-bag-plus"></i> Add to Cart</button></div></article></div>
+                        <div class="col-md-6 col-xl-4"><article class="product-card"><div class="product-icon"><img src="./IMGAES/images (2).jpg" alt="Antiseptic medicine production"></div><div class="product-info"><small>WOUND CARE</small><h5>Antiseptic Solution</h5><p>100ml bottle</p><h4>UGX 16,500</h4><button class="btn btn-primary w-100 add-cart" data-name="Antiseptic Solution" data-price="16500"><i class="bi bi-bag-plus"></i> Add to Cart</button></div></article></div>
+                    </div>
+                    <h3 id="personal-care" class="fw-bold mb-3">Personal Care</h3>
+                    <div class="row g-4">
+                        <div class="col-md-6 col-xl-4"><article class="product-card"><div class="product-icon"><img src="./IMGAES/download (2).jpg" alt="Personal care capsules"></div><div class="product-info"><small>PERSONAL CARE</small><h5>Hand Sanitizer</h5><p>500ml pump bottle</p><h4>UGX 17,000</h4><button class="btn btn-primary w-100 add-cart" data-name="Hand Sanitizer" data-price="17000"><i class="bi bi-bag-plus"></i> Add to Cart</button></div></article></div>
+                        <div class="col-md-6 col-xl-4"><article class="product-card"><div class="product-icon"><img src="./IMGAES/images (1).jpg" alt="Protective healthcare equipment"></div><div class="product-info"><small>PERSONAL CARE</small><h5>Protective Face Masks</h5><p>Pack of 20</p><h4>UGX 20,000</h4><button class="btn btn-primary w-100 add-cart" data-name="Protective Face Masks" data-price="20000"><i class="bi bi-bag-plus"></i> Add to Cart</button></div></article></div>
+                        <div class="col-md-6 col-xl-4"><article class="product-card"><div class="product-icon"><img src="./IMGAES/images (7).jpg" alt="Gentle skin care and medicine"></div><div class="product-info"><small>PERSONAL CARE</small><h5>Gentle Skin Cream</h5><p>100ml tube</p><h4>UGX 24,000</h4><button class="btn btn-primary w-100 add-cart" data-name="Gentle Skin Cream" data-price="24000"><i class="bi bi-bag-plus"></i> Add to Cart</button></div></article></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <section class="py-5" style="background:#f7faf8">
+        <div class="container">
+            <div class="row g-4 align-items-center">
+                <div class="col-lg-7"><span style="color:#087f73;font-weight:800;text-transform:uppercase">Responsible use</span><h2 style="color:#12344a">Buy confidently and use medicines safely</h2><p style="color:#667978">Read product labels, follow healthcare professional instructions and do not exceed recommended doses. If symptoms persist or worsen, seek medical advice. Lisa Pharmaceuticals may request prescription verification for restricted medicines.</p></div>
+                <div class="col-lg-5"><div style="border:1px solid #dce8e5;border-radius:12px;padding:22px;background:white"><h5>Need product help?</h5><p style="color:#667978">Our team can help with availability, general product questions and order support.</p><a href="./contact.html" style="color:#087f73;font-weight:800">Contact Lisa Pharmaceuticals</a></div></div>
+            </div>
+        </div>
+    </section>
+    <footer class="main-footer"><div class="container"><div class="row g-4"><div class="col-lg-5"><h3 class="footer-logo"><img src="./lisa-logo.png" alt="Lisa Pharmaceuticals logo"><span>LISA PHARMACEUTICALS</span></h3><p class="footer-description">Trusted medicines and everyday wellness essentials.</p></div><div class="col-lg-3"><h5>Quick links</h5><ul class="footer-links"><li><a href="./index.html">Home</a></li><li><a href="./shop.html">Shop</a></li><li><a href="./about.html">About</a></li><li><a href="./services.html">Services</a></li><li><a href="./prescription.html">Prescriptions</a></li><li><a href="./contact.html">Contact</a></li><li><a href="./checkout.html">Checkout</a></li></ul></div><div class="col-lg-4"><h5>Contact</h5><p class="footer-description mb-1">Wilson Road, Kampala, Uganda</p><p class="footer-description mb-1">0779296966</p><p class="footer-description">info@lisapharmaceuticals.com</p></div></div><hr class="footer-divider"><div class="footer-bottom"><p>&copy; 2026 Lisa Pharmaceuticals. All Rights Reserved.</p></div></div></footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./cart.js"></script>
+    <script src="./auth.js"></script>
+</body>
+</html>
